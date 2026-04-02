@@ -1,0 +1,11 @@
+# 🔹 Dependencies
+node_modules/
+
+# 🔹 Environment files (secrets)
+.env
+# 🔹 Build output
+dist/
+build/
+
+# Allow example file
+!.env.example
